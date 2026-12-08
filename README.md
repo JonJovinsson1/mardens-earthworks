@@ -1,42 +1,36 @@
-# Mardens Earthworks — Website
+# Marsden Earthworks — Website
 
-Simple, fast, static website for **Mardens Earthworks** (servicing Perth to Lancelin, WA). Zero frameworks or build step required.
+Static website for **Marsden Earthworks** (Carramar, WA — servicing Perth to Lancelin). Zero frameworks or build step required.
 
-## Files
+## Wired-In Business Details
 
-- `index.html` — Single-page layout (hero, services, equipment, recent work gallery, Perth–Lancelin service corridor, how it works, quote form).
-- `styles.css` — Responsive mobile-first styles using `Space Grotesk`, `Plus Jakarta Sans`, and `JetBrains Mono`.
-- `script.js` — Mobile nav toggle, quote form validation, and `mailto:` / `sms:` / clipboard quote builder.
-- `images/` — GenAI brand mark and placeholder trade photography ready to swap for real photos.
+Pulled directly from `marsdenearthworks.builtforperth.com.au`:
+
+- **Business Name:** Marsden Earthworks
+- **Phone:** `0426 407 598` (`+61426407598`)
+- **Email:** `marsdenearthworks@hotmail.com`
+- **ABN:** `41 651 436 747`
+- **Base:** Carramar, WA (`31.70° S · 115.78° E`), servicing Perth to Lancelin
+- **Facebook:** `https://www.facebook.com/profile.php?id=100090352669162`
+
+## Improvements Over the Existing Site
+
+1. **Zero-delay Hero Paint & Real Machine Specs:** Immediate first-paint headline, plus clear specs for his real fleet (`1.8t Mini Excavator` ~1.0m access and `Toyota Huski 6 Skid Steer` ~1.4m access) instead of generic civil machinery claims.
+2. **Full-Colour WA-Specific Photography:** Replaces B&W stock dump trucks, graders, and German-branded excavators (and removes `"Photo coming soon"` placeholders) with realistic Perth sand/limestone/Colorbond visuals ready to swap for Jimmy's real photos.
+3. **Interactive Before / After Site Cut & Suburb Explorer:** Includes a draggable/keyboard-accessible site-cut comparison and an interactive Perth-to-Lancelin corridor explorer with balanced layout and a 1-click `Quote for <Suburb>` flow.
+4. **Concreter & Backyard Focus:** Highlights **Backyard Clean-Ups**, **Formwork for Concreters**, **Footings & Trenching**, and **Site Cleans & Final Trim** directly on the homepage.
 
 ## Photo Shot List for Jimmy
 
-All 5 site photo slots are currently filled with realistic WA example shots so Jimmy can see the exact framing needed. Send landscape (horizontal) daylight phone photos to swap each one:
+Send **5 landscape (horizontal) daylight phone photos** to swap out the placeholder visuals under `images/`:
 
-1. `images/hero-earthworks.jpg` — **Hero Banner**: Wide shot of the Bobcat/excavator working on a clean block or pad (sunlight, good space around the machine).
-2. `images/excavator-1-8t.jpg` — **1.8t Mini Excavator (`Our Gear`)**: Side/rear-three-quarter shot of his 1.8t excavator in a backyard or tight side-access job.
-3. `images/bobcat-huski-6.jpg` — **Toyota Huski 6 Bobcat (`Our Gear`)**: Front three-quarter shot of his Huski 6 scooping sand/roadbase or prepping a pad/driveway.
-4. `images/work-footings.jpg` — **Footings (`Recent Work`)**: Freshly dug, clean straight footing trenches with string lines or pegs before pour.
-5. `images/work-site-clean.jpg` — **Site Clean (`Recent Work`)**: Finished, freshly cleared and levelled sand block/backyard ready for handover.
+1. `images/hero-earthworks.jpg` — **Hero Banner:** Wide shot of his Bobcat or excavator working on a sunny block or driveway pad with breathing room around the machine.
+2. `images/excavator-1-8t.jpg` — **1.8t Mini Excavator:** Side/three-quarter shot of his 1.8t excavator in a backyard or tight side-access job.
+3. `images/bobcat-huski-6.jpg` — **Toyota Huski 6 Bobcat:** Front three-quarter shot of his Huski 6 scooping sand/roadbase or prepping a driveway/pad.
+4. `images/work-footings.jpg` — **Footings:** Freshly dug, straight footing trenches with string lines/pegs before concrete.
+5. `images/work-site-clean.jpg` — **Site Clean:** A finished, freshly cleared and levelled sand block/backyard ready for handover.
 
-*(Logo icon is `images/mardens-logo.jpg` — can be kept or swapped if he already has a business logo.)*
-
-## Notes & Assumptions From Your Brief
-
-The following wording from the notes was interpreted for clarity — please confirm before going live for customers:
-
-1. `Escavator 1.8` → **1.8t Mini Excavator**
-2. `Bobcat - husky 6` → **Toyota Huski 6 Skid Steer (Bobcat)**
-3. `formwork for converters` → **Formwork for Concreters** (sub-base prep, boxing-ready pads, and trims for driveways, slabs, and paths)
-
-## Placeholders to Swap Before Publishing
-
-Search and replace these placeholders in `index.html` and `script.js`:
-
-- **Phone number**: `0400 000 000` / `+61400000000` (in `index.html` and `BUSINESS_PHONE_E164` in `script.js`)
-- **Email address**: `quotes@mardensearthworks.com.au` (in `index.html` and `BUSINESS_EMAIL` in `script.js`)
-- **ABN**: `ABN: 00 000 000 000` (in `index.html` footer)
-- **Operating hours**: `Mon–Sat · Early starts available` (in `index.html` contact card)
+*(The hexagonal brand icon is `images/mardens-logo.jpg` — ready to keep or swap if Jimmy already has an existing logo file.)*
 
 ## Preview Locally
 
@@ -44,5 +38,3 @@ Search and replace these placeholders in `index.html` and `script.js`:
 cd /Users/jonjovinsson/.gemini/antigravity/scratch/mardens-earthworks
 python3 -m http.server 8000
 ```
-
-Then open `http://localhost:8000`.
