@@ -4,14 +4,26 @@ Simple, fast, static website for **Mardens Earthworks** (servicing Perth to Lanc
 
 ## Files
 
-- `index.html` — Single-page layout (hero, services, equipment, Perth–Lancelin service corridor, how it works, quote form).
-- `styles.css` — Responsive mobile-first styles and CSS custom properties.
+- `index.html` — Single-page layout (hero, services, equipment, recent work gallery, Perth–Lancelin service corridor, how it works, quote form).
+- `styles.css` — Responsive mobile-first styles using `Space Grotesk`, `Plus Jakarta Sans`, and `JetBrains Mono`.
 - `script.js` — Mobile nav toggle, quote form validation, and `mailto:` / `sms:` / clipboard quote builder.
-- `images/hero-earthworks.jpg` — Generated hero photograph of a compact skid steer grading a coastal WA sandy site. (The two cards under **Our Gear** use matching technical SVG illustrations that can easily be swapped for real photos of his 1.8t excavator and Huski 6 when ready.)
+- `images/` — GenAI brand mark and placeholder trade photography ready to swap for real photos.
+
+## Photo Shot List for Jimmy
+
+All 5 site photo slots are currently filled with realistic WA example shots so Jimmy can see the exact framing needed. Send landscape (horizontal) daylight phone photos to swap each one:
+
+1. `images/hero-earthworks.jpg` — **Hero Banner**: Wide shot of the Bobcat/excavator working on a clean block or pad (sunlight, good space around the machine).
+2. `images/excavator-1-8t.jpg` — **1.8t Mini Excavator (`Our Gear`)**: Side/rear-three-quarter shot of his 1.8t excavator in a backyard or tight side-access job.
+3. `images/bobcat-huski-6.jpg` — **Toyota Huski 6 Bobcat (`Our Gear`)**: Front three-quarter shot of his Huski 6 scooping sand/roadbase or prepping a pad/driveway.
+4. `images/work-footings.jpg` — **Footings (`Recent Work`)**: Freshly dug, clean straight footing trenches with string lines or pegs before pour.
+5. `images/work-site-clean.jpg` — **Site Clean (`Recent Work`)**: Finished, freshly cleared and levelled sand block/backyard ready for handover.
+
+*(Logo icon is `images/mardens-logo.jpg` — can be kept or swapped if he already has a business logo.)*
 
 ## Notes & Assumptions From Your Brief
 
-The following wording from the notes was interpreted for clarity — please confirm with your mate before going live:
+The following wording from the notes was interpreted for clarity — please confirm before going live for customers:
 
 1. `Escavator 1.8` → **1.8t Mini Excavator**
 2. `Bobcat - husky 6` → **Toyota Huski 6 Skid Steer (Bobcat)**
@@ -25,7 +37,6 @@ Search and replace these placeholders in `index.html` and `script.js`:
 - **Email address**: `quotes@mardensearthworks.com.au` (in `index.html` and `BUSINESS_EMAIL` in `script.js`)
 - **ABN**: `ABN: 00 000 000 000` (in `index.html` footer)
 - **Operating hours**: `Mon–Sat · Early starts available` (in `index.html` contact card)
-- **Photos**: Swap the generated images in `images/` with real photos of his 1.8t excavator, Toyota Huski 6, and recent local jobs when ready.
 
 ## Preview Locally
 
@@ -35,7 +46,3 @@ python3 -m http.server 8000
 ```
 
 Then open `http://localhost:8000`.
-
-## Deploying
-
-Because it is plain HTML, CSS, and JS, you can upload the whole folder directly to Cloudflare Pages, Netlify, or any static web host.
